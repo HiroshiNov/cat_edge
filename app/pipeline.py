@@ -1,5 +1,5 @@
 import time, cv2, json, os
-from client import InferClient
+from cat_contracts_client import InferClient
 from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
